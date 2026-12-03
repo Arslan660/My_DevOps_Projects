@@ -1,0 +1,12 @@
+# Trivy debugging and outdated reports
+trivy-debug.*
+trivy-report.txt
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local environment and secrets
+.venv/
+venv/
+.env
